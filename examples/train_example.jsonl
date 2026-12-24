@@ -1,0 +1,7 @@
+{"task":"ae","value":"周四","exact":false}
+{"task":"ae","value":"AX-1008","exact":true}
+{"task":"key","query":["青岚A","何时交货","当前项目"],"positive":["青岚A","交付日","当前项目"],"negatives":[["青岚B","交付日","当前项目"],["青岚A","验收日","当前项目"],["青岚A","负责人","当前项目"],["青岚A","交付日","上一期"]]}
+{"task":"parse","mode":"write","input":"青岚A的交付日定在周四，我按这个排运输。","target":[{"subject":"青岚A","attribute":"交付日","scope":"当前项目","intent":"NEW","value":"周四"}],"candidates":[{"address":["青岚A","交付日","当前项目"],"evidence":"青岚A的交付日定在周四","intent":"NEW","explicit_reuse":false,"task_dependency":true}]}
+{"task":"parse","mode":"write","input":"青岚A的交付日改成周五，刚确认了。","target":[{"subject":"青岚A","attribute":"交付日","scope":"当前项目","intent":"CHANGE","value":"周五"}],"candidates":[{"address":["青岚A","交付日","当前项目"],"evidence":"青岚A的交付日改成周五","intent":"CHANGE","explicit_reuse":false,"task_dependency":true}]}
+{"task":"parse","mode":"read","input":"青岚B什么时候交付？","target":[["青岚B","交付日","当前项目"]]}
+{"task":"qa","address":["青岚B","交付日","当前项目"],"evidence":"青岚B周六交付","value":"周六","exact":true,"question":"青岚B什么时候交付？","answer":"周六"}
